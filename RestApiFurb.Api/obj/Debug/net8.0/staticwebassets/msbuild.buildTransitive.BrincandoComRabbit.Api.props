@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\BrincandoComRabbit.Api.props" />
+</Project>

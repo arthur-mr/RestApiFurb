@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\RestApiFurb.Api.props" />
+</Project>
