@@ -22,7 +22,7 @@ internal class ComandaMap : IEntityTypeConfiguration<Comanda>
             .IsRequired();
 
         builder.HasMany(c => c.ProdutosComanda)
-            .WithOne(pc => pc.Comanda)         // <<— aqui!
+            .WithOne(pc => pc.Comanda)
             .HasForeignKey(pc => pc.ComandaId)
             .OnDelete(DeleteBehavior.NoAction)
             .IsRequired();
